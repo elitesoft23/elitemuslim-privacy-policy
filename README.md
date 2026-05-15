@@ -1,1 +1,1 @@
-# elitemuslim-privacy-policy
+# elitemuslim
